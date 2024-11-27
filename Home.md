@@ -8,4 +8,4 @@
 
 ![диаграмма вариантов использования](https://github.com/user-attachments/assets/f46524e5-5c65-43b7-beff-df7e822eaef0)
                                                        
-
+![диаграмма классов](https://github.com/user-attachments/assets/68c8624e-abcf-423d-bdc9-26639463259e)

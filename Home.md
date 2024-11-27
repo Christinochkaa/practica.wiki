@@ -1,4 +1,3 @@
-Welcome to the practica wiki!
 [ТЗ.odt](https://github.com/user-attachments/files/17934030/default.odt)
 
 [шаблоны приложения.odt](https://github.com/user-attachments/files/17934032/default.odt)
@@ -6,5 +5,5 @@ Welcome to the practica wiki!
 [спецификация.odt](https://github.com/user-attachments/files/17934033/default.odt)
 
 ![диаграмма вариантов использования](https://github.com/user-attachments/assets/f46524e5-5c65-43b7-beff-df7e822eaef0)
-                                                         Диаграмма вариантов использования
+                                                       
 
